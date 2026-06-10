@@ -36,6 +36,7 @@ export const siteConfig = {
     {
       id: "v1",
       name: "Vehicle 1",
+      desc: "7 Seater • AC • Comfortable",
       seats: 7,
       ac: true,
       type: "Comfort",
@@ -45,6 +46,7 @@ export const siteConfig = {
     {
       id: "v2",
       name: "Vehicle 2",
+      desc: "7 Seater • AC • Premium",
       seats: 7,
       ac: true,
       type: "Premium",
@@ -64,6 +66,16 @@ export const siteConfig = {
       id: "t2",
       text: "Driver was very professional.",
       author: "Customer 2",
+    },
+    {
+      id: "t3",
+      text: "Driver was good.",
+      author: "Customer 3",
+    },
+    {
+      id: "t4",
+      text: "Great service.",
+      author: "Customer 4",
     },
   ],
 

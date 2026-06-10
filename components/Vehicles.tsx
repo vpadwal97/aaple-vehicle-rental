@@ -1,7 +1,5 @@
-const vehicles = [
-  { name: "[Vehicle 1]", desc: "7 Seater • AC • Comfortable" },
-  { name: "[Vehicle 2]", desc: "7 Seater • AC • Premium" },
-];
+import { siteConfig } from "@/config/site";
+
 
 export default function Vehicles() {
   return (
@@ -10,7 +8,7 @@ export default function Vehicles() {
         <h2 className="text-2xl font-bold mb-6">Our Vehicles</h2>
 
         <div className="grid md:grid-cols-2 gap-6">
-          {vehicles.map((v) => (
+          {siteConfig.vehicles.map((v) => (
             <div
               key={v.name}
               className="p-4 bg-white dark:bg-gray-800 border dark:border-gray-700 rounded shadow"
